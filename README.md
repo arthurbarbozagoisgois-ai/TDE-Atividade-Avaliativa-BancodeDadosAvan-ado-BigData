@@ -1,6 +1,6 @@
-# TDE Banco de Dados Avançado e Big Data
+# TDE Atividade Avaliativa Banco de Dados
 
-Disciplina: 
+Disciplina: Banco de Dados Avançado e Big Data
 
 Docente:
 
