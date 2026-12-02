@@ -4,4 +4,4 @@ Disciplina: Banco de Dados Avançado e Big Data
 
 Docente: Thiago Nelson
 
-Discentes:
+Discentes: Igor Gabriel, Iago Lopes, Arthur Barboza, Daniel
